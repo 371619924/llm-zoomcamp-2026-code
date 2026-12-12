@@ -952,6 +952,7 @@ source = { editable = "." }
 dependencies = [
     { name = "jupyter" },
     { name = "minsearch" },
+    { name = "notebook" },
     { name = "openai" },
     { name = "python-dotenv" },
     { name = "requests" },
@@ -961,6 +962,7 @@ dependencies = [
 requires-dist = [
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "minsearch", specifier = ">=0.2.0" },
+    { name = "notebook", specifier = ">=7.6.6" },
     { name = "openai", specifier = ">=3.67.0" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "requests", specifier = ">=2.34.2" },
